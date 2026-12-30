@@ -40,7 +40,7 @@ Client code is private, so the links go to the live products. Demos on request.
 
 | Project | What it is |
 | --- | --- |
-| **Natalic** (in development, source not public yet) | Nintendo DS emulator for Android with 4x resolution rendering, save states and support for Manic EMU and Delta skins. Kotlin, Jetpack Compose and a melonDS DS core ported to OpenGL ES 3.2. |
+| [Natalic](https://github.com/noirelab/Natalic) (in development) | Nintendo DS emulator for Android with 4x resolution rendering, save states and support for Manic EMU and Delta skins. Kotlin, Jetpack Compose and a melonDS DS core ported to OpenGL ES 3.2. |
 | [formula-lamia](https://github.com/noirelab/formula-lamia) | Neuroevolution demo: 150 cars learn to drive on 2026 F1 circuits. React and three.js, runs offline. |
 | [sandbar](https://github.com/noirelab/sandbar) | River sandbar segmentation from Sentinel-2 satellite imagery. |
 | [visao-bracol](https://github.com/noirelab/visao-bracol) | Stress classification on coffee leaves (BRACOL): classical ML vs YOLO. |
